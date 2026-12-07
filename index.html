@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9dfc9"><meta name="description" content="A little piece of forever — a wedding invitation.">
+  <title>Ajay & Kajal | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="door-intro" id="doorIntro" aria-label="Tap to open the invitation">
+    <div class="door-half door-left"></div><div class="door-half door-right"></div>
+    <button class="door-prompt" id="openDoors" aria-label="Tap to open our wedding invitation">
+      <b>TAP TO OPEN</b>
+    </button>
+    <button class="skip-door" id="skipDoor">Skip intro</button>
+  </div>
+  <section class="curtain-intro" id="curtainIntro" aria-label="Wedding introduction">
+    <div class="curtain curtain-left" aria-hidden="true"></div>
+    <div class="curtain curtain-right" aria-hidden="true"></div>
+    <div class="curtain-valance" aria-hidden="true">
+      <svg viewBox="0 0 400 44" preserveAspectRatio="none" width="100%" height="100%">
+        <defs>
+          <linearGradient id="swagGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f7ebd8"/>
+            <stop offset="65%" stop-color="#e7d2b2"/>
+            <stop offset="100%" stop-color="#cbb18c"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,0 H400 V10 Q350,40 300,10 Q250,40 200,10 Q150,40 100,10 Q50,40 0,10 Z" fill="url(#swagGrad)" stroke="#bfa172" stroke-width="1"/>
+        <path d="M0,10 Q50,40 100,10 Q150,40 200,10 Q250,40 300,10 Q350,40 400,10" fill="none" stroke="#fff7ea" stroke-width="2" stroke-dasharray="1 4.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="curtain-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="curtain-copy">
+      <p class="eyebrow">Together with their families</p>
+      <h1 class="couple-script"><span>Ajay</span><i>&amp;</i><span>Kajal</span></h1>
+      <div class="ornament-divider" aria-hidden="true">
+        <svg viewBox="0 0 260 24" width="260" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 12 H44 C56 12 62 5 74 6 C84 7 88 15 98 14 C106 13 110 9 116 12" stroke="#b69760" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M56 9 C54 4 49 3 46 5 C49 8 52 9 56 9 Z" fill="#b69760" opacity=".85"/>
+          <path d="M77 6 C79 2 84 1 87 3 C84 6 80 7 77 6 Z" fill="#b69760" opacity=".85"/>
+          <path d="M97 14 C99 18 104 19 107 17 C104 14 100 13 97 14 Z" fill="#b69760" opacity=".85"/>
+          <path d="M130 4 L136 12 L130 20 L124 12 Z" fill="#a8884f"/>
+          <path d="M252 12 H216 C204 12 198 5 186 6 C176 7 172 15 162 14 C154 13 150 9 144 12" stroke="#b69760" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M204 9 C206 4 211 3 214 5 C211 8 208 9 204 9 Z" fill="#b69760" opacity=".85"/>
+          <path d="M183 6 C181 2 176 1 173 3 C176 6 180 7 183 6 Z" fill="#b69760" opacity=".85"/>
+          <path d="M163 14 C161 18 156 19 153 17 C156 14 160 13 163 14 Z" fill="#b69760" opacity=".85"/>
+        </svg>
+      </div>
+      <p class="married-line">ARE GETTING MARRIED</p>
+    </div>
+    <a href="#invitation" class="scroll-cue" id="scrollCue"><span>SCROLL</span><small>⌄</small></a>
+  </section>
+  <main id="top">
+    <section class="hero section-shell" id="invitation">
+      <div class="arch-stage">
+        <img src="invitation-assets/invitation-assets/lantern_left.png" class="lantern lantern-left" alt="" aria-hidden="true">
+        <img src="invitation-assets/invitation-assets/lantern_small.png" class="lantern lantern-small" alt="" aria-hidden="true">
+        <img src="invitation-assets/invitation-assets/lantern_right.png" class="lantern lantern-right" alt="" aria-hidden="true">
+        <div class="arch-card">
+          <p class="devanagari arch-anim" style="--d:0.1s">॥ श्री गणेशाय नमः ॥</p>
+          <p class="mantra arch-anim" style="--d:0.22s">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+          <p class="eyebrow arch-anim" style="--d:0.35s">With the blessings of Lord Ganesha</p>
+          <p class="intro-line arch-anim" style="--d:0.45s">we request the honour of your presence<br>at the wedding celebration of</p>
+          <img src="invitation-assets/invitation-assets/divider_1.png" class="rose-divider-img arch-anim" style="--d:0.55s" alt="" aria-hidden="true">
+          <div class="arch-couple">
+            <h2 class="arch-name arch-anim" style="--d:0.65s">Ajay</h2>
+            <p class="parent-line arch-anim" style="--d:0.75s">S/O Shri Rajiv Kapoor &amp; Smt. Meera Kapoor</p>
+            <span class="arch-amp arch-anim" style="--d:0.85s">&amp;</span>
+            <h2 class="arch-name arch-anim" style="--d:0.95s">Kajal</h2>
+            <p class="parent-line arch-anim" style="--d:1.05s">D/O Shri Arvind Shah &amp; Smt. Kavita Shah</p>
+          </div>
+          <img src="invitation-assets/invitation-assets/divider_2.png" class="rose-divider-img arch-anim" style="--d:1.15s" alt="" aria-hidden="true">
+          <p class="arch-date arch-anim" style="--d:1.25s">Saturday, 13<sup>th</sup> February 2027</p>
+          <p class="event-title arch-anim" style="--d:1.35s">SHUBH VIVAH</p>
+          <p class="venue arch-anim" style="--d:1.45s">The Oberoi Udaivilas, Udaipur</p>
+        </div>
+      </div>
+      <a class="outline-button hero-cta" href="#celebrations">Explore the celebration ↓</a>
+    </section>
+    <section class="scratch-section section-shell" id="saveTheDate">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h2 class="scratch-title">Scratch to Reveal</h2>
+      <div class="ornament-divider" aria-hidden="true">
+        <svg viewBox="0 0 260 24" width="260" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 12 H44 C56 12 62 5 74 6 C84 7 88 15 98 14 C106 13 110 9 116 12" stroke="#b69760" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M56 9 C54 4 49 3 46 5 C49 8 52 9 56 9 Z" fill="#b69760" opacity=".85"/>
+          <path d="M77 6 C79 2 84 1 87 3 C84 6 80 7 77 6 Z" fill="#b69760" opacity=".85"/>
+          <path d="M97 14 C99 18 104 19 107 17 C104 14 100 13 97 14 Z" fill="#b69760" opacity=".85"/>
+          <path d="M130 4 L136 12 L130 20 L124 12 Z" fill="#a8884f"/>
+          <path d="M252 12 H216 C204 12 198 5 186 6 C176 7 172 15 162 14 C154 13 150 9 144 12" stroke="#b69760" stroke-width="1.15" stroke-linecap="round"/>
+          <path d="M204 9 C206 4 211 3 214 5 C211 8 208 9 204 9 Z" fill="#b69760" opacity=".85"/>
+          <path d="M183 6 C181 2 176 1 173 3 C176 6 180 7 183 6 Z" fill="#b69760" opacity=".85"/>
+          <path d="M163 14 C161 18 156 19 153 17 C156 14 160 13 163 14 Z" fill="#b69760" opacity=".85"/>
+        </svg>
+      </div>
+      <div class="scratch-heart">
+        <svg class="heart-clip-defs" width="0" height="0" aria-hidden="true">
+          <defs>
+            <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+              <path d="M 0.5,0.96 C 0.48,0.94 0.04,0.66 0.04,0.34 C 0.04,0.14 0.20,0.04 0.35,0.06 C 0.43,0.07 0.48,0.12 0.5,0.18 C 0.52,0.12 0.57,0.07 0.65,0.06 C 0.80,0.04 0.96,0.14 0.96,0.34 C 0.96,0.66 0.52,0.94 0.5,0.96 Z"/>
+            </clipPath>
+          </defs>
+        </svg>
+        <svg class="heart-frame" viewBox="0 0 100 92" aria-hidden="true">
+          <path d="M 50,88.3 C 48,86.5 4,60.7 4,31.3 C 4,12.9 20,3.7 35,5.5 C 43,6.4 48,11.0 50,16.6 C 52,11.0 57,6.4 65,5.5 C 80,3.7 96,12.9 96,31.3 C 96,60.7 52,86.5 50,88.3 Z" fill="#fbf4e9" stroke="#bfa26b" stroke-width="1.4"/>
+          <path d="M 50,84.5 C 48.2,82.8 7.5,58.5 7.5,31.3 C 7.5,15.5 21.5,7.3 34.5,8.9 C 42,9.8 47.5,14.2 50,19.8 C 52.5,14.2 58,9.8 65.5,8.9 C 78.5,7.3 92.5,15.5 92.5,31.3 C 92.5,58.5 51.8,82.8 50,84.5 Z" fill="none" stroke="#d8c49e" stroke-width="0.7" stroke-dasharray="1.3 2.1"/>
+        </svg>
+        <div class="scratch-under">
+          <span class="reveal-day">SATURDAY</span>
+          <strong class="reveal-num">13</strong>
+          <em class="reveal-month">February</em>
+          <small class="reveal-year">2027</small>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch the heart to reveal the wedding date"></canvas>
+        <svg class="heart-frame heart-frame-overlay" viewBox="0 0 100 92" aria-hidden="true">
+          <path d="M 50,88.3 C 48,86.5 4,60.7 4,31.3 C 4,12.9 20,3.7 35,5.5 C 43,6.4 48,11.0 50,16.6 C 52,11.0 57,6.4 65,5.5 C 80,3.7 96,12.9 96,31.3 C 96,60.7 52,86.5 50,88.3 Z" fill="none" stroke="#bfa26b" stroke-width="1.4"/>
+          <path d="M 50,84.5 C 48.2,82.8 7.5,58.5 7.5,31.3 C 7.5,15.5 21.5,7.3 34.5,8.9 C 42,9.8 47.5,14.2 50,19.8 C 52.5,14.2 58,9.8 65.5,8.9 C 78.5,7.3 92.5,15.5 92.5,31.3 C 92.5,58.5 51.8,82.8 50,84.5 Z" fill="none" stroke="#e4d4b4" stroke-width="0.65" stroke-dasharray="1.2 2.0" opacity=".75"/>
+        </svg>
+        <div class="scratch-hand" id="scratchHand" aria-hidden="true">
+          <svg viewBox="0 0 32 34" width="38" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12.5 4.2C12.5 2.7 13.7 1.5 15.2 1.5C16.7 1.5 17.9 2.7 17.9 4.2V13.3C18.5 12.9 19.2 12.6 20 12.6C21.3 12.6 22.4 13.4 22.8 14.6C23.4 14.2 24.1 14 24.8 14C26.4 14 27.7 15.3 27.7 16.9V21.8C27.7 26.8 23.8 30.8 18.8 30.8H16.2C12.9 30.8 10 29.1 8.3 26.3L5.2 21.3C4.4 20 4.8 18.3 6.1 17.5C7.3 16.8 8.9 17.1 9.7 18.2L12.5 21.6V4.2Z" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="rgba(255,255,255,0.12)"/>
+          </svg>
+        </div>
+      </div>
+      <p class="hint" id="scratchHint">Scratch the heart to reveal our date</p>
+      <button class="save-date-btn" id="saveDateBtn" type="button">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2.5" y="3.5" width="15" height="14" rx="2"/>
+          <path d="M6.5 2v3M13.5 2v3M2.5 7.5h15"/>
+          <path d="M7.5 12.2l1.8 1.8 3.4-3.6"/>
+        </svg>
+        SAVE THE DATE
+      </button>
+    </section>
+    <section class="celebrations section-shell" id="celebrations">
+      <p class="eyebrow">JOIN US FOR</p>
+      <h2 class="celebrations-title">The Celebrations</h2>
+      <div class="event-stack">
+        <article class="event-arch-card" data-butterfly="left">
+          <div class="card-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="card-butterfly butterfly-left" aria-hidden="true">
+            <svg viewBox="0 0 64 56" width="52" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="wing-left">
+                <path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <g class="wing-right">
+                <path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <ellipse cx="32" cy="30" rx="1.8" ry="10" fill="#7d534b"/>
+              <path d="M31 21 C28 15, 25 14, 24 15 M33 21 C36 15, 39 14, 40 15" stroke="#7d534b" stroke-width="1" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <img src="invitation-assets/invitation-assets/haldi_icon.png?v=2" class="event-art" alt="Haldi celebration illustration">
+          <h3 class="event-script">Haldi</h3>
+          <div class="mini-dot-divider" aria-hidden="true"><span></span><b style="background:#d9a63a"></b><span></span></div>
+          <p class="event-weekday">FRIDAY</p>
+          <p class="event-meta event-date-line">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12" rx="1.8"/><path d="M6 2v2.5M12 2v2.5M2.5 7h13"/></svg>
+            <span>19 FEBRUARY 2027</span>
+          </p>
+          <p class="event-meta">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5v3.8l2.5 1.5" stroke-linecap="round"/></svg>
+            <span>10:00 AM onwards</span>
+          </p>
+          <p class="event-spot">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 16s5-4.6 5-8.5a5 5 0 1 0-10 0C4 11.4 9 16 9 16Z"/><circle cx="9" cy="7.5" r="1.8"/></svg>
+            <span>Poolside Courtyard</span>
+          </p>
+          <p class="event-place">The Palace Lawns, Udaipur</p>
+          <p class="event-dress-label">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 3.5l3 1.5 3-1.5 3 2-1.5 3-1.5-.8V15H6V7.7l-1.5.8L3 5.5l3-2Z" stroke-linejoin="round"/></svg>
+            <span>DRESS CODE</span>
+          </p>
+          <p class="event-dress-value">Shades of yellow</p>
+          <a class="map-pill-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Oberoi+Udaivilas+Udaipur">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2.5 4.5l4.5-1.5 4 1.5 4.5-1.5v10.5l-4.5 1.5-4-1.5-4.5 1.5V4.5Z" stroke-linejoin="round"/><path d="M7 3v10.5M11 4.5V15"/></svg>
+            <span>VIEW ON MAP</span>
+          </a>
+        </article>
+
+        <article class="event-arch-card" data-butterfly="right">
+          <div class="card-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="card-butterfly butterfly-right" aria-hidden="true">
+            <svg viewBox="0 0 64 56" width="52" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="wing-left">
+                <path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <g class="wing-right">
+                <path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <ellipse cx="32" cy="30" rx="1.8" ry="10" fill="#7d534b"/>
+              <path d="M31 21 C28 15, 25 14, 24 15 M33 21 C36 15, 39 14, 40 15" stroke="#7d534b" stroke-width="1" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <img src="invitation-assets/invitation-assets/mehendi_icon.png?v=2" class="event-art" alt="Mehendi celebration illustration">
+          <h3 class="event-script">Mehendi</h3>
+          <div class="mini-dot-divider" aria-hidden="true"><span></span><b style="background:#6c8b60"></b><span></span></div>
+          <p class="event-weekday">FRIDAY</p>
+          <p class="event-meta event-date-line">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12" rx="1.8"/><path d="M6 2v2.5M12 2v2.5M2.5 7h13"/></svg>
+            <span>19 FEBRUARY 2027</span>
+          </p>
+          <p class="event-meta">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5v3.8l2.5 1.5" stroke-linecap="round"/></svg>
+            <span>4:00 PM onwards</span>
+          </p>
+          <p class="event-spot">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 16s5-4.6 5-8.5a5 5 0 1 0-10 0C4 11.4 9 16 9 16Z"/><circle cx="9" cy="7.5" r="1.8"/></svg>
+            <span>Garden Terrace</span>
+          </p>
+          <p class="event-place">The Palace Lawns, Udaipur</p>
+          <p class="event-dress-label">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 3.5l3 1.5 3-1.5 3 2-1.5 3-1.5-.8V15H6V7.7l-1.5.8L3 5.5l3-2Z" stroke-linejoin="round"/></svg>
+            <span>DRESS CODE</span>
+          </p>
+          <p class="event-dress-value">Greens &amp; pastels</p>
+          <a class="map-pill-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Oberoi+Udaivilas+Udaipur">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2.5 4.5l4.5-1.5 4 1.5 4.5-1.5v10.5l-4.5 1.5-4-1.5-4.5 1.5V4.5Z" stroke-linejoin="round"/><path d="M7 3v10.5M11 4.5V15"/></svg>
+            <span>VIEW ON MAP</span>
+          </a>
+        </article>
+
+        <article class="event-arch-card" data-butterfly="left">
+          <div class="card-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="card-butterfly butterfly-left" aria-hidden="true">
+            <svg viewBox="0 0 64 56" width="52" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="wing-left">
+                <path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <g class="wing-right">
+                <path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <ellipse cx="32" cy="30" rx="1.8" ry="10" fill="#7d534b"/>
+              <path d="M31 21 C28 15, 25 14, 24 15 M33 21 C36 15, 39 14, 40 15" stroke="#7d534b" stroke-width="1" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <img src="invitation-assets/invitation-assets/sangeet_icon.png?v=2" class="event-art" alt="Sangeet celebration illustration">
+          <h3 class="event-script">Sangeet</h3>
+          <div class="mini-dot-divider" aria-hidden="true"><span></span><b style="background:#8f5e76"></b><span></span></div>
+          <p class="event-weekday">SATURDAY</p>
+          <p class="event-meta event-date-line">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12" rx="1.8"/><path d="M6 2v2.5M12 2v2.5M2.5 7h13"/></svg>
+            <span>20 FEBRUARY 2027</span>
+          </p>
+          <p class="event-meta">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5v3.8l2.5 1.5" stroke-linecap="round"/></svg>
+            <span>7:30 PM onwards</span>
+          </p>
+          <p class="event-spot">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 16s5-4.6 5-8.5a5 5 0 1 0-10 0C4 11.4 9 16 9 16Z"/><circle cx="9" cy="7.5" r="1.8"/></svg>
+            <span>Grand Ballroom</span>
+          </p>
+          <p class="event-place">The Palace Lawns, Udaipur</p>
+          <p class="event-dress-label">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 3.5l3 1.5 3-1.5 3 2-1.5 3-1.5-.8V15H6V7.7l-1.5.8L3 5.5l3-2Z" stroke-linejoin="round"/></svg>
+            <span>DRESS CODE</span>
+          </p>
+          <p class="event-dress-value">Indo-western glam</p>
+          <a class="map-pill-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Oberoi+Udaivilas+Udaipur">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2.5 4.5l4.5-1.5 4 1.5 4.5-1.5v10.5l-4.5 1.5-4-1.5-4.5 1.5V4.5Z" stroke-linejoin="round"/><path d="M7 3v10.5M11 4.5V15"/></svg>
+            <span>VIEW ON MAP</span>
+          </a>
+        </article>
+
+        <article class="event-arch-card" data-butterfly="right">
+          <div class="card-petals" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="card-butterfly butterfly-right" aria-hidden="true">
+            <svg viewBox="0 0 64 56" width="52" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="wing-left">
+                <path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <g class="wing-right">
+                <path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/>
+                <path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/>
+              </g>
+              <ellipse cx="32" cy="30" rx="1.8" ry="10" fill="#7d534b"/>
+              <path d="M31 21 C28 15, 25 14, 24 15 M33 21 C36 15, 39 14, 40 15" stroke="#7d534b" stroke-width="1" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <img src="invitation-assets/invitation-assets/wedding_icon.png?v=1" class="event-art" alt="Wedding mandap illustration">
+          <h3 class="event-script">Wedding</h3>
+          <p class="event-subtitle">SHUBH VIVAH</p>
+          <div class="mini-dot-divider" aria-hidden="true"><span></span><b style="background:#8e4e65"></b><span></span></div>
+          <p class="event-weekday">SUNDAY</p>
+          <p class="event-meta event-date-line">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.5" y="3.5" width="13" height="12" rx="1.8"/><path d="M6 2v2.5M12 2v2.5M2.5 7h13"/></svg>
+            <span>21 FEBRUARY 2027</span>
+          </p>
+          <p class="event-meta">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="9" cy="9" r="6.5"/><path d="M9 5.5v3.8l2.5 1.5" stroke-linecap="round"/></svg>
+            <span>7:00 PM onwards</span>
+          </p>
+          <p class="event-spot">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 16s5-4.6 5-8.5a5 5 0 1 0-10 0C4 11.4 9 16 9 16Z"/><circle cx="9" cy="7.5" r="1.8"/></svg>
+            <span>The Palace Lawns</span>
+          </p>
+          <p class="event-place">Udaipur, Rajasthan</p>
+          <p class="event-dress-label">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 3.5l3 1.5 3-1.5 3 2-1.5 3-1.5-.8V15H6V7.7l-1.5.8L3 5.5l3-2Z" stroke-linejoin="round"/></svg>
+            <span>DRESS CODE</span>
+          </p>
+          <p class="event-dress-value">Traditional ethnic</p>
+          <a class="map-pill-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Oberoi+Udaivilas+Udaipur">
+            <svg viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2.5 4.5l4.5-1.5 4 1.5 4.5-1.5v10.5l-4.5 1.5-4-1.5-4.5 1.5V4.5Z" stroke-linejoin="round"/><path d="M7 3v10.5M11 4.5V15"/></svg>
+            <span>VIEW ON MAP</span>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="countdown-section section-shell">
+      <p class="eyebrow">COUNTING DOWN TO</p>
+      <h2 class="countdown-title">Our Forever</h2>
+      <div class="countdown-frame-wrap">
+        <img src="invitation-assets/invitation-assets/countdown_frame.png?v=3" class="countdown-frame-img" alt="" aria-hidden="true">
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span>DAYS</span></div>
+          <div><strong id="hours">00</strong><span>HOURS</span></div>
+          <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+          <div><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+      </div>
+      <p class="section-subtitle">until we say “I do”</p>
+    </section>
+    <section class="thankyou-finale" id="thankYou">
+      <div class="finale-petals" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="finale-butterflies" aria-hidden="true">
+        <div class="fly-butterfly fb-1">
+          <svg viewBox="0 0 64 56" width="38" height="34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g class="wing-left"><path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <g class="wing-right"><path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <ellipse cx="32" cy="30" rx="1.7" ry="9.5" fill="#7d534b"/>
+          </svg>
+        </div>
+        <div class="fly-butterfly fb-2">
+          <svg viewBox="0 0 64 56" width="32" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g class="wing-left"><path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <g class="wing-right"><path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <ellipse cx="32" cy="30" rx="1.7" ry="9.5" fill="#7d534b"/>
+          </svg>
+        </div>
+        <div class="fly-butterfly fb-3">
+          <svg viewBox="0 0 64 56" width="28" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g class="wing-left"><path d="M31 28 C22 10, 4 6, 4 20 C4 28, 16 32, 30 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M30 31 C19 32, 8 42, 14 49 C20 54, 28 44, 31 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <g class="wing-right"><path d="M33 28 C42 10, 60 6, 60 20 C60 28, 48 32, 34 30 Z" fill="#f3b6b2" stroke="#c87b78" stroke-width="1"/><path d="M34 31 C45 32, 56 42, 50 49 C44 54, 36 44, 33 33 Z" fill="#f7cbc7" stroke="#c87b78" stroke-width="1"/></g>
+            <ellipse cx="32" cy="30" rx="1.7" ry="9.5" fill="#7d534b"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="thankyou-top">
+        <p class="eyebrow">WITH LOVE &amp; GRATITUDE</p>
+        <h2 class="thankyou-title">Thank You</h2>
+        <div class="pearl-divider" aria-hidden="true"><span></span><b></b><b></b><b></b><span></span></div>
+        <p class="thankyou-msg">for your love and blessings.<br>Our celebration will not<br>be complete without you.</p>
+        <p class="thankyou-withlove">With love,</p>
+        <p class="thankyou-couple">Ajay <i>&amp;</i> Kajal</p>
+        <p class="thankyou-families">&amp; the Kapoor and Shah families</p>
+        <p class="hashtag">#AjayWedsKajal</p>
+      </div>
+
+      <div class="finale-spacer" aria-hidden="true"></div>
+
+      <div class="finale-blessing">
+        <p class="eyebrow">LEAVE US A BLESSING</p>
+        <button class="blessing-pill-btn" id="openBlessingBtn" type="button">
+          <svg viewBox="0 0 28 24" width="18" height="15" fill="none" aria-hidden="true">
+            <path d="M13.5 12 C9 4, 2 3, 2 9 C2 13, 8 14, 13.5 13 Z" fill="#f3b6b2" stroke="#b36c6b" stroke-width="1.2"/>
+            <path d="M13.5 13.5 C8 14, 4 18, 7 21 C10 23, 13 18, 13.5 14.5 Z" fill="#f7cbc7" stroke="#b36c6b" stroke-width="1.2"/>
+            <path d="M14.5 12 C19 4, 26 3, 26 9 C26 13, 20 14, 14.5 13 Z" fill="#f3b6b2" stroke="#b36c6b" stroke-width="1.2"/>
+            <path d="M14.5 13.5 C20 14, 24 18, 21 21 C18 23, 15 18, 14.5 14.5 Z" fill="#f7cbc7" stroke="#b36c6b" stroke-width="1.2"/>
+          </svg>
+          <span>SEND A BLESSING</span>
+        </button>
+        <form id="blessingForm" class="blessing-form" hidden>
+          <input id="blessingInput" required maxlength="120" placeholder="Write a blessing for the couple...">
+          <button class="solid-button" type="submit">Send</button>
+        </form>
+        <p class="blessing-sub">A butterfly will carry it up to us.</p>
+        <div id="blessingWall" class="blessing-wall"></div>
+
+        <div class="pearl-divider finale-divider" aria-hidden="true"><span></span><b></b><b></b><b></b><span></span></div>
+        <footer class="finale-footer">
+          <p class="finale-date">Saturday, 13 February 2027 · The Oberoi Udaivilas, Udaipur</p>
+          <p class="finale-made">MADE WITH <span>♥</span> FOR OUR PEOPLE</p>
+          <small>A little piece of forever, crafted with love.</small>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body></html>
