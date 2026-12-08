@@ -7,7 +7,6 @@ let doorTimers=[];
 function openInvitationDoors(){if(doorIntro.classList.contains('open'))return;window.scrollTo(0,0);const btn=$('#openDoors');if(btn)btn.remove();doorIntro.classList.add('open');startMusic();doorTimers.push(setTimeout(()=>curtainIntro.classList.add('reveal'),1550),setTimeout(()=>{doorIntro.classList.add('gone');document.body.classList.remove('doors-locked');window.scrollTo(0,0);document.body.classList.add('intro-complete')},1800))}
 $('#openDoors').addEventListener('click',openInvitationDoors);
 document.querySelectorAll('.door-half').forEach(d=>d.addEventListener('click',openInvitationDoors));
-$('#skipDoor').addEventListener('click',()=>{doorTimers.forEach(clearTimeout);const btn=$('#openDoors');if(btn)btn.remove();doorIntro.classList.add('gone');document.body.classList.remove('doors-locked');window.scrollTo(0,0);startMusic();requestAnimationFrame(()=>curtainIntro.classList.add('reveal'));document.body.classList.add('intro-complete')});
 const revealTargets=document.querySelectorAll('#invitation,#saveTheDate,#mandapLunch,.ritual-block,#celebrations,.event-arch-card,#vivahSanskar,.countdown-section,.thankyou-top,.finale-blessing');
 if('IntersectionObserver'in window){
   const scrollObs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');scrollObs.unobserve(e.target)}})},{threshold:.02,rootMargin:'0px 0px -30px 0px'});
@@ -78,36 +77,29 @@ if(openBlessingBtn&&blessingForm){
 }
 blessingForm.addEventListener('submit',e=>{e.preventDefault();const input=$('#blessingInput'),value=input.value.trim();if(!value)return;const chip=document.createElement('span');chip.className='blessing';chip.textContent='🦋 '+value;$('#blessingWall').prepend(chip);input.value='';blessingForm.hidden=true});
 const shareBtn=$('#shareButton');if(shareBtn)shareBtn.addEventListener('click',async()=>{const share={title:CONFIG.couple+' — Wedding Invitation',text:'Join us as we celebrate our wedding on 3 February 2027!',url:location.href};try{if(navigator.share)await navigator.share(share);else{await navigator.clipboard.writeText(location.href);alert('Invitation link copied!')}}catch(e){}});
-// Ambient wedding melody (Raag Yaman-inspired warm flute/harp chimes)
-const musicBtn=$('#musicToggle');
-let audioCtx=null,musicTimer=null,musicOn=false,noteIdx=0;
-const notes=[293.66,329.63,369.99,440.00,493.88,554.37,587.33,493.88,440.00,369.99,329.63,293.66];
-function playChime(){
-  if(!audioCtx||!musicOn)return;
-  const now=audioCtx.currentTime,freq=notes[noteIdx%notes.length];noteIdx++;
-  const osc=audioCtx.createOscillator(),sub=audioCtx.createOscillator(),gain=audioCtx.createGain();
-  osc.type='sine';osc.frequency.setValueAtTime(freq,now);
-  sub.type='triangle';sub.frequency.setValueAtTime(freq*0.5,now);
-  gain.gain.setValueAtTime(0.0001,now);
-  gain.gain.exponentialRampToValueAtTime(0.04,now+0.18);
-  gain.gain.exponentialRampToValueAtTime(0.0001,now+2.1);
-  osc.connect(gain);sub.connect(gain);gain.connect(audioCtx.destination);
-  osc.start(now);sub.start(now);osc.stop(now+2.15);sub.stop(now+2.15);
+// Background wedding song playback
+const musicBtn=$('#musicToggle'),bgMusic=$('#bgMusic');
+let musicOn=false;
+if(bgMusic)bgMusic.volume=0.65;
+function setMusicUI(playing){
+  musicOn=playing;
+  if(musicBtn){
+    musicBtn.classList.toggle('playing',playing);
+    musicBtn.setAttribute('aria-pressed',playing?'true':'false');
+  }
 }
 function startMusic(){
-  if(musicOn)return;
-  musicOn=true;
-  if(musicBtn){musicBtn.classList.add('playing');musicBtn.setAttribute('aria-pressed','true');}
-  const AC=window.AudioContext||window.webkitAudioContext;
-  if(AC&&!audioCtx)audioCtx=new AC();
-  if(audioCtx&&audioCtx.state==='suspended')audioCtx.resume();
-  playChime();
-  musicTimer=setInterval(playChime,1150);
+  if(!bgMusic){setMusicUI(true);return;}
+  if(musicOn&&!bgMusic.paused)return;
+  const p=bgMusic.play();
+  setMusicUI(true);
+  if(p&&typeof p.catch==='function'){
+    p.catch(()=>setMusicUI(false));
+  }
 }
 function stopMusic(){
-  musicOn=false;
-  if(musicBtn){musicBtn.classList.remove('playing');musicBtn.setAttribute('aria-pressed','false');}
-  clearInterval(musicTimer);musicTimer=null;
+  if(bgMusic)bgMusic.pause();
+  setMusicUI(false);
 }
 if(musicBtn){
   musicBtn.addEventListener('click',()=>musicOn?stopMusic():startMusic());
