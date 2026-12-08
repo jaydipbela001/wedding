@@ -8,11 +8,30 @@ function openInvitationDoors(){if(doorIntro.classList.contains('open'))return;wi
 $('#openDoors').addEventListener('click',openInvitationDoors);
 document.querySelectorAll('.door-half').forEach(d=>d.addEventListener('click',openInvitationDoors));
 const revealTargets=document.querySelectorAll('#invitation,#saveTheDate,#mandapLunch,.ritual-block,#celebrations,.event-arch-card,#vivahSanskar,.countdown-section,.thankyou-top,.finale-blessing');
+const stepTargets=document.querySelectorAll(
+  '.arch-anim,.hero-cta,'+
+  '.scratch-section .eyebrow,.scratch-section .scratch-title,.scratch-section .ornament-divider,.scratch-section .scratch-heart,.scratch-section .hint,'+
+  '.ritual-block .ritual-art-wrap,.ritual-block .ritual-wave-cap,.ritual-block .ritual-kicker,.ritual-block .ritual-title-row,.ritual-block .ritual-tagline,.ritual-block .ritual-pill,.ritual-lotus-divider,'+
+  '.event-arch-card .event-art,.event-arch-card .event-script,.event-arch-card .mini-dot-divider,.event-arch-card .event-weekday,.event-arch-card .event-meta,.event-arch-card .event-spot,.event-arch-card .event-place,.event-arch-card .event-dress-label,.event-arch-card .event-dress-value,.event-arch-card .map-pill-btn,'+
+  '.vivah-top-scroll,.vivah-header,.vivah-art-wrap,.vivah-kicker,.vivah-title-row,.vivah-tagline,.vivah-info-box,.vivah-btn-wrap,.vivah-bottom-lotus'
+);
 if('IntersectionObserver'in window){
   const scrollObs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');scrollObs.unobserve(e.target)}})},{threshold:.02,rootMargin:'0px 0px -30px 0px'});
   revealTargets.forEach(el=>scrollObs.observe(el));
+  const stepObs=new IntersectionObserver((entries)=>{
+    const visible=entries.filter(e=>e.isIntersecting);
+    visible.forEach((e,idx)=>{
+      const delay=Math.min(idx*0.11,0.77);
+      e.target.style.transitionDelay=delay+'s';
+      e.target.classList.add('in-view');
+      stepObs.unobserve(e.target);
+      setTimeout(()=>{e.target.style.transitionDelay=''},(delay+0.85)*1000);
+    });
+  },{threshold:.08,rootMargin:'0px 0px -24px 0px'});
+  stepTargets.forEach(el=>stepObs.observe(el));
 }else{
   revealTargets.forEach(el=>el.classList.add('in-view'));
+  stepTargets.forEach(el=>el.classList.add('in-view'));
 }
 // Countdown: edit this date in CONFIG below for your own event.
 const CONFIG={weddingDate:'2027-02-03T19:00:00+05:30',couple:'Ajay & Kajal'};

@@ -678,7 +678,13 @@ body.doors-locked {
     z-index: 3;
     pointer-events: none;
     transform-origin: top center;
-    filter: drop-shadow(0 8px 14px rgba(80, 62, 34, .16))
+    filter: drop-shadow(0 8px 14px rgba(80, 62, 34, .16));
+    opacity: 0;
+    transition: opacity .9s ease .15s
+}
+
+.hero.in-view .lantern {
+    opacity: 1
 }
 
 .lantern-left {
@@ -732,11 +738,11 @@ body.doors-locked {
 
 .arch-anim {
     opacity: 0;
-    transform: translateY(14px);
-    transition: opacity .75s ease var(--d, 0s), transform .75s cubic-bezier(.22, 1, .36, 1) var(--d, 0s)
+    transform: translateY(16px);
+    transition: opacity .75s cubic-bezier(.22, 1, .36, 1), transform .75s cubic-bezier(.22, 1, .36, 1)
 }
 
-.hero.in-view .arch-anim {
+.arch-anim.in-view {
     opacity: 1;
     transform: translateY(0)
 }
@@ -819,11 +825,11 @@ body.doors-locked {
 .hero-cta {
     margin-top: 24px;
     opacity: 0;
-    transform: translateY(14px);
-    transition: opacity .75s ease 1.55s, transform .75s cubic-bezier(.22, 1, .36, 1) 1.55s, background .25s, color .25s, border-color .25s
+    transform: translateY(16px);
+    transition: opacity .75s cubic-bezier(.22, 1, .36, 1), transform .75s cubic-bezier(.22, 1, .36, 1), background .25s, color .25s, border-color .25s
 }
 
-.hero.in-view .hero-cta {
+.hero-cta.in-view {
     opacity: 1;
     transform: translateY(0)
 }
@@ -2825,7 +2831,6 @@ footer small {
     transform: translateY(24px) scale(.95)
 }
 
-.scratch-section.in-view .eyebrow,
 .celebrations.in-view .eyebrow,
 .countdown-section.in-view .eyebrow,
 .thankyou-top.in-view .eyebrow,
@@ -2835,7 +2840,6 @@ footer small {
     transition-delay: .05s
 }
 
-.scratch-section.in-view .scratch-title,
 .celebrations.in-view .celebrations-title,
 .countdown-section.in-view .countdown-title,
 .thankyou-top.in-view .thankyou-title {
@@ -2844,7 +2848,6 @@ footer small {
     transition-delay: .16s
 }
 
-.scratch-section.in-view .ornament-divider,
 .thankyou-top.in-view .pearl-divider,
 .finale-blessing.in-view .blessing-pill-btn {
     opacity: 1;
@@ -2852,7 +2855,6 @@ footer small {
     transition-delay: .26s
 }
 
-.scratch-section.in-view .scratch-heart,
 .countdown-section.in-view .countdown-frame-wrap,
 .thankyou-top.in-view .thankyou-msg,
 .finale-blessing.in-view .blessing-sub {
@@ -2861,13 +2863,21 @@ footer small {
     transition-delay: .36s
 }
 
-.scratch-section.in-view .hint,
 .countdown-section.in-view .section-subtitle,
 .thankyou-top.in-view .thankyou-withlove,
 .finale-blessing.in-view .finale-divider {
     opacity: 1;
     transform: translateY(0);
     transition-delay: .48s
+}
+
+.scratch-section .eyebrow.in-view,
+.scratch-section .scratch-title.in-view,
+.scratch-section .ornament-divider.in-view,
+.scratch-section .scratch-heart.in-view,
+.scratch-section .hint.in-view {
+    opacity: 1;
+    transform: translateY(0) scale(1)
 }
 
 .thankyou-top.in-view .thankyou-couple,
@@ -2899,17 +2909,72 @@ footer small {
 .countdown-section.in-view .countdown div:nth-child(3) { opacity: 1; transition-delay: .66s }
 .countdown-section.in-view .countdown div:nth-child(4) { opacity: 1; transition-delay: .76s }
 
+.ritual-block .ritual-art-wrap,
+.ritual-block .ritual-wave-cap,
+.ritual-block .ritual-kicker,
+.ritual-block .ritual-title-row,
+.ritual-block .ritual-tagline,
+.ritual-block .ritual-pill,
+.ritual-lotus-divider,
 .event-arch-card .event-art,
 .event-arch-card .event-script,
-.event-arch-card .map-pill-btn {
+.event-arch-card .mini-dot-divider,
+.event-arch-card .event-weekday,
+.event-arch-card .event-meta,
+.event-arch-card .event-spot,
+.event-arch-card .event-place,
+.event-arch-card .event-dress-label,
+.event-arch-card .event-dress-value,
+.event-arch-card .map-pill-btn,
+.vivah-top-scroll,
+.vivah-header,
+.vivah-art-wrap,
+.vivah-kicker,
+.vivah-title-row,
+.vivah-tagline,
+.vivah-info-box,
+.vivah-btn-wrap,
+.vivah-bottom-lotus {
     opacity: 0;
-    transform: translateY(14px);
-    transition: opacity .7s ease, transform .7s cubic-bezier(.22, 1, .36, 1)
+    transform: translateY(18px);
+    transition: opacity .75s cubic-bezier(.22, 1, .36, 1), transform .75s cubic-bezier(.22, 1, .36, 1)
 }
 
-.event-arch-card.in-view .event-art { opacity: 1; transform: translateY(0); transition-delay: .18s }
-.event-arch-card.in-view .event-script { opacity: 1; transform: translateY(0); transition-delay: .28s }
-.event-arch-card.in-view .map-pill-btn { opacity: 1; transform: translateY(0); transition-delay: .4s }
+.ritual-block .ritual-art-wrap,
+.event-arch-card .event-art,
+.vivah-art-wrap {
+    transform: translateY(20px) scale(.96)
+}
+
+.ritual-block .ritual-art-wrap.in-view,
+.ritual-block .ritual-wave-cap.in-view,
+.ritual-block .ritual-kicker.in-view,
+.ritual-block .ritual-title-row.in-view,
+.ritual-block .ritual-tagline.in-view,
+.ritual-block .ritual-pill.in-view,
+.ritual-lotus-divider.in-view,
+.event-arch-card .event-art.in-view,
+.event-arch-card .event-script.in-view,
+.event-arch-card .mini-dot-divider.in-view,
+.event-arch-card .event-weekday.in-view,
+.event-arch-card .event-meta.in-view,
+.event-arch-card .event-spot.in-view,
+.event-arch-card .event-place.in-view,
+.event-arch-card .event-dress-label.in-view,
+.event-arch-card .event-dress-value.in-view,
+.event-arch-card .map-pill-btn.in-view,
+.vivah-top-scroll.in-view,
+.vivah-header.in-view,
+.vivah-art-wrap.in-view,
+.vivah-kicker.in-view,
+.vivah-title-row.in-view,
+.vivah-tagline.in-view,
+.vivah-info-box.in-view,
+.vivah-btn-wrap.in-view,
+.vivah-bottom-lotus.in-view {
+    opacity: 1;
+    transform: translateY(0) scale(1)
+}
 
 .music-fab {
     position: fixed;
@@ -3072,7 +3137,31 @@ footer small {
     .event-arch-card,
     .event-arch-card .event-art,
     .event-arch-card .event-script,
+    .event-arch-card .mini-dot-divider,
+    .event-arch-card .event-weekday,
+    .event-arch-card .event-meta,
+    .event-arch-card .event-spot,
+    .event-arch-card .event-place,
+    .event-arch-card .event-dress-label,
+    .event-arch-card .event-dress-value,
     .event-arch-card .map-pill-btn,
+    .ritual-block .ritual-art-wrap,
+    .ritual-block .ritual-wave-cap,
+    .ritual-block .ritual-kicker,
+    .ritual-block .ritual-title-row,
+    .ritual-block .ritual-tagline,
+    .ritual-block .ritual-pill,
+    .ritual-lotus-divider,
+    .vivah-top-scroll,
+    .vivah-header,
+    .vivah-art-wrap,
+    .vivah-kicker,
+    .vivah-title-row,
+    .vivah-tagline,
+    .vivah-info-box,
+    .vivah-btn-wrap,
+    .vivah-bottom-lotus,
+    .lantern,
     .hero-cta,
     .arch-card,
     .arch-anim {
