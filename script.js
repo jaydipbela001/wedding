@@ -34,7 +34,7 @@ if('IntersectionObserver'in window){
   stepTargets.forEach(el=>el.classList.add('in-view'));
 }
 // Countdown: edit this date in CONFIG below for your own event.
-const CONFIG={weddingDate:'2027-02-03T23:00:00+05:30',couple:'Ajay & Kajal'};
+const CONFIG={weddingDate:'2027-02-03T11:00:00+05:30',couple:'Ajay & Kajal'};
 function updateCountdown(){const diff=Math.max(0,new Date(CONFIG.weddingDate)-new Date());const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff/3600000)%24,minutes:Math.floor(diff/60000)%60,seconds:Math.floor(diff/1000)%60};Object.entries(vals).forEach(([k,v])=>$('#'+k).textContent=String(v).padStart(2,'0'))}updateCountdown();setInterval(updateCountdown,1000);
 // Scratch canvas card
 const canvas=$('#scratchCanvas'),ctx=canvas.getContext('2d',{willReadFrequently:true}),scratchSection=$('#saveTheDate'),scratchHand=$('#scratchHand'),scratchHint=$('#scratchHint');
@@ -82,7 +82,27 @@ canvas.addEventListener('pointercancel',()=>scratching=false);
 setupScratch();
 window.addEventListener('resize',()=>{if(!cleared)setupScratch()});
 $('#saveDateBtn').addEventListener('click',()=>{
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART:20270203T173000Z','DTEND:20270203T193000Z','SUMMARY:Ajay & Kajal Wedding - Shubh Vivah','LOCATION:Bhinda, Kalyanpur, Gujarat','DESCRIPTION:Join us to celebrate the wedding of Ajay & Kajal!','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const ics=[
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'BEGIN:VTIMEZONE',
+    'TZID:Asia/Kolkata',
+    'BEGIN:STANDARD',
+    'TZOFFSETFROM:+0530',
+    'TZOFFSETTO:+0530',
+    'TZNAME:IST',
+    'DTSTART:19700101T000000',
+    'END:STANDARD',
+    'END:VTIMEZONE',
+    'BEGIN:VEVENT',
+    'DTSTART;TZID=Asia/Kolkata:20270203T110000',
+    'DTEND;TZID=Asia/Kolkata:20270203T130000',
+    'SUMMARY:Ajay & Kajal Wedding - Shubh Vivah',
+    'LOCATION:Village: Bhinda\\, Taluka: Khambhalia\\, District: Devbhumi Dwarka\\, Gujarat',
+    'DESCRIPTION:Join us to celebrate the wedding of Ajay & Kajal!',
+    'END:VEVENT',
+    'END:VCALENDAR'
+  ].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='Ajay-Kajal-Wedding.ics';a.click();
 });
 // Guest blessings stay in the current browser session.
