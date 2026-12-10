@@ -114,7 +114,7 @@ if(openBlessingBtn&&blessingForm){
     if(show)$('#blessingInput').focus();
   });
 }
-blessingForm.addEventListener('submit',e=>{e.preventDefault();const input=$('#blessingInput'),value=input.value.trim();if(!value)return;const chip=document.createElement('span');chip.className='blessing';chip.textContent='🦋 '+value;$('#blessingWall').prepend(chip);input.value='';blessingForm.hidden=true});
+blessingForm.addEventListener('submit',e=>{e.preventDefault();const input=$('#blessingInput'),value=input.value.trim();if(!value)return;const chip=document.createElement('span');chip.className='blessing';chip.textContent='🦋 '+value;$('#blessingWall').prepend(chip);input.value='';blessingForm.hidden=true;const waUrl='https://wa.me/918160618998?text='+encodeURIComponent('Blessings for '+CONFIG.couple+' 🦋\n\n'+value);window.open(waUrl,'_blank','noopener,noreferrer')});
 const shareBtn=$('#shareButton');if(shareBtn)shareBtn.addEventListener('click',async()=>{const share={title:CONFIG.couple+' — Wedding Invitation',text:'Join us as we celebrate our wedding on 3 February 2027!',url:location.href};try{if(navigator.share)await navigator.share(share);else{await navigator.clipboard.writeText(location.href);alert('Invitation link copied!')}}catch(e){}});
 // Background wedding song playback
 const musicBtn=$('#musicToggle'),bgMusic=$('#bgMusic');
